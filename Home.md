@@ -5,7 +5,7 @@
 Wiki
 
 - システム概要 (システム概要)
-- [データ設計 (データ設計)](url)
+- [データ設計 (データ設計)](https://github.com/mitsurufarm/mitsurufarm.github.io/wiki/%E5%9C%83%E5%A0%B4%E8%A8%98%E9%8C%B2%E3%82%A2%E3%83%97%E3%83%AA-%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E6%A7%8B%E6%88%90%E8%A8%AD%E8%A8%88%E6%9B%B8)
 - テーブル構成設計 (テーブル構成設計)
 - DynamoDB詳細設計 (DynamoDB詳細設計)
 - API設計 (API設計)
